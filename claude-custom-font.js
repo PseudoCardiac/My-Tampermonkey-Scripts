@@ -13,6 +13,7 @@ const CODE_FONT = "Iosevka";
 
 setTimeout( () => {
     document.documentElement.style.setProperty( '--font-claude-response', AGENT_FONT );
+    document.documentElement.style.setProperty( '--font-anthropic-sans', AGENT_FONT );
     document.documentElement.style.setProperty( '--font-mono', CODE_FONT );
 }, 1000 );
 
