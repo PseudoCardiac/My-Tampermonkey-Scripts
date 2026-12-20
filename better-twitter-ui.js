@@ -19,7 +19,13 @@ style.textContent = `
     [data-testid="AppTabBar_Explore_Link"] {
         display: none
     }
+    [data-testid="AppTabBar_Calls_Link"] {
+        display: none
+    }
     [href="/i/grok"] {
+        display: none
+    }
+    [href="/compose/articles"] {
         display: none
     }
     [href="/i/jf/creators/studio"] {
@@ -71,4 +77,4 @@ setTimeout( () => {
     </div>
 </a>
     `);
-}, 1000 );
+}, 3000 );
